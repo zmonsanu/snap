@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CSP solo para la interfaz (Swagger UI en /docs necesita scripts en línea, por eso no es una cabecera global). -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'">
+  <title>Snap</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">Snap</a>
+    <nav id="nav" class="nav" aria-label="Sesión"></nav>
+  </header>
+  <main id="app" tabindex="-1"></main>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
