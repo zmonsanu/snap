@@ -1,0 +1,28 @@
+﻿node_modules/
+dist/
+
+# Bases de datos SQLite (datos de usuarios y hashes)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Configuración local de herramientas / editor
+.claude/
+.vscode/
+.idea/
+
+# Logs y temporales
+*.log
+coverage/
+.DS_Store
+Thumbs.db
